@@ -1,0 +1,42 @@
+body{
+    margin: 0px;
+    padding: 0%;
+    background-color: #A5F4FD;
+}
+
+.cabecera{
+    display: flex;
+    border: 2px #000000 solid;
+    gap: 550px;
+    background-color: white;
+}
+
+.valores{
+    list-style: none;
+    display: flex;
+    gap: 10%;
+}
+
+
+.menu1{
+    background-color: white;
+    width: 800px;
+    height: 700px;
+    margin: 20px auto;
+
+}
+
+
+.textoB{
+ background-color: #E3FEFF;
+ margin: 150px;
+}
+
+.cuadro{
+    background-color: #E3FEFF;
+}
+
+.info1{
+    display: flex;
+
+}
